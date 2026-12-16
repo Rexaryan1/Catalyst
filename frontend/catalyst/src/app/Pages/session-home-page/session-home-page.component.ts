@@ -283,6 +283,10 @@ export class SessionHomePageComponent implements OnInit, OnDestroy {
       });
   }
 
+  goToPremium(): void {
+    this.router.navigate(['/pricing']);
+  }
+
   retrySessionFetch(cardIndex: number): void {
     this.cards[cardIndex] = {
       ...this.cards[cardIndex],

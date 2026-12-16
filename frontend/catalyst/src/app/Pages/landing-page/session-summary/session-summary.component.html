@@ -100,7 +100,7 @@
           </div>
           <p class="stile-muted">{{ card.completionMessage ?? 'Done for today' }}</p>
           <button class="stile-cta" (click)="reviewSession(i)">Review session →</button>
-          <span class="stile-upsell-badge" *ngIf="card.premiumUpsell">Go Premium for multiple sessions a day</span>
+          <button class="stile-upsell-badge" *ngIf="card.premiumUpsell" (click)="goToPremium()">Go Premium for multiple sessions a day</button>
         </ng-container>
 
         <!-- Error -->

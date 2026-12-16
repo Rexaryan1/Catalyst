@@ -239,4 +239,8 @@ export class SessionSummaryComponent implements OnInit, OnDestroy {
   goToSessions(): void {
     this.router.navigate(['/sessions']);
   }
+
+  goToPremium(): void {
+    this.router.navigate(['/pricing']);
+  }
 }

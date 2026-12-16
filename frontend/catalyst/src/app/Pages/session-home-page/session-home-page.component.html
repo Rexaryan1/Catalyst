@@ -182,7 +182,7 @@
                 <span class="sh-muted">{{ card.completionMessage ?? 'Done for today' }}</span>
                 <button class="sh-btn sh-btn--cta sh-btn--full" (click)="reviewSession(i)">Review session →</button>
                 @if (card.premiumUpsell) {
-                  <span class="sh-upsell-badge">Go Premium for multiple sessions a day</span>
+                  <button class="sh-upsell-badge" (click)="goToPremium()">Go Premium for multiple sessions a day</button>
                 }
               </div>
             }
