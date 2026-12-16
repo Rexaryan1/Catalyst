@@ -446,13 +446,27 @@
 }
 
 .sh-upsell-badge {
+  width: 100%;
   text-align: center;
   font-size: 0.78rem;
+  font-weight: 600;
+  font-family: 'AlbertSans-Regular', sans-serif;
   color: #D3C182;
   background: rgba(211, 193, 130, 0.1);
   border: 1px solid rgba(211, 193, 130, 0.22);
   border-radius: 8px;
-  padding: 0.45rem 0.75rem;
+  padding: 0.55rem 0.75rem;
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
+
+  &:hover {
+    background: rgba(211, 193, 130, 0.18);
+    border-color: rgba(211, 193, 130, 0.4);
+  }
+
+  &:active {
+    transform: scale(0.98);
+  }
 }
 
 .sh-done-label {
