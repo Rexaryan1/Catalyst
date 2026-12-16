@@ -13,7 +13,7 @@ import {NgIf} from "@angular/common";
 })
 export class Footer {
   isVisible = false;
-  private readonly excludedRoutes = ['/preview' , '/register' , '/landing' ,'/prompt'];
+  private readonly excludedRoutes = ['/preview' , '/register' , '/landing' ,'/prompt', '/sessions/quiz', '/sessions/review'];
 
   constructor(private router: Router, private activatedRoute: ActivatedRoute ) {
     this.router.events.subscribe(event => {
